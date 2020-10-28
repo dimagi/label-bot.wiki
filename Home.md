@@ -5,8 +5,8 @@ label-bot is a GitHub bot that is used to manage labels on PRs and Issues. It ha
 ## Pull Requests
 
 * **auto-labels**: Add labels to PRs based on paths of files changed.
+* **wip**: Mark PR as pending if certain labels are present.
 * **review**: (disabled) Add / remove labels to PRs when created / new files are pushed.
-* **wip**: (disabled) Mark PR as pending if certain labels are present.
 
 ## Issues
 
